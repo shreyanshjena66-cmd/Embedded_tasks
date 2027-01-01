@@ -62,4 +62,4 @@ Task_4/
 │   ├── 01_idle_0pct.png
 │   ├── 02_ramping_soft_stop_start.png
 │   └── 03_full_speed_99pct.png
-└── README.md
+└── README.md```
